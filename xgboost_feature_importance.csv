@@ -1,0 +1,295 @@
+Feature,Importance
+COGSRate,0.31987518
+SelfDeliveryRevenue,0.23939915
+Total_Revenue,0.1284793
+OPEXRate,0.090329014
+DD_share,0.03530256
+InStoreRevenue,0.034209847
+UE_share,0.023817817
+UberEatsRevenue,0.020167071
+UberEatsOrders,0.01131749
+RestaurantName_Urban Burgers Bistro,0.00821753
+DoorDashOrders,0.0075143944
+DoorDashRevenue,0.0060279365
+SD_share,0.0053349794
+InStoreShare,0.005150055
+InStoreOrders,0.0047886227
+MonthlyOrders,0.0046471925
+CommissionRate,0.0046014474
+RestaurantName_Urban Pizza Grill,0.004174612
+RestaurantName_Classic Pizza Eatery,0.0031720304
+RestaurantName_Red Bistro,0.0031035596
+RestaurantName_Lotus House,0.0030556978
+CuisineType_Kebabs/Mediterranean,0.0029723435
+RestaurantName_Lucky Burgers Kitchen,0.0029241883
+DeliveryCostBurden,0.0029008705
+DeliveryRadiusKM,0.0028229265
+SelfDeliveryOrders,0.0027857807
+RestaurantName_Classic Pizza Diner,0.0020011256
+RestaurantName_King Pizza Eatery,0.0018780074
+AOV,0.0018440323
+RestaurantName_Sakura Kitchen,0.0012584192
+RestaurantName_Top Chicken Dishes Tavern,0.0012217091
+SD_DeliveryTotalCost,0.0011982342
+RestaurantName_Spice Diner,0.0011821619
+RestaurantID,0.0011207049
+RestaurantName_Classic Pizza House,0.0011088469
+Subregion_West Auckland,0.0009775211
+Subregion_North Shore,0.0009760019
+Segment_QSR,0.000962762
+RestaurantName_Sakura Diner,0.0008806206
+GrowthFactor,0.00071956863
+RestaurantName_Classic Pizza Tavern,0.0006842498
+RestaurantName_Tandoori Tavern,0.0005996992
+RestaurantName_Classic Pizza Kitchen,0.0005568694
+RestaurantName_Lucky Pizza Diner,0.0005174496
+RestaurantName_Tandoori Corner,0.00051212753
+RestaurantName_Classic Pizza Cafe,0.00051198987
+RestaurantName_Golden Tavern,0.00033539892
+CuisineType_Japanese,0.00032116848
+RestaurantName_Lotus Kitchen,0.00031262424
+RestaurantName_Bombay Tavern,0.00025719297
+RestaurantName_King Burgers Grill,0.000255265
+RestaurantName_Ottoman Eatery,0.00023686037
+RestaurantName_Top Burgers Grill,0.00017022801
+RestaurantName_Mediterranean Tavern,0.00017020143
+CuisineType_Indian,0.00013747124
+RestaurantName_Bombay Corner,0.0
+RestaurantName_Bombay Diner,0.0
+RestaurantName_Bombay Cafe,0.0
+CuisineType_Pizza,0.0
+RestaurantName_Urban Pizza Corner,0.0
+RestaurantName_Urban Pizza Cafe,0.0
+RestaurantName_Urban Chicken Dishes Eatery,0.0
+RestaurantName_Urban Chicken Dishes Grill,0.0
+RestaurantName_Urban Chicken Dishes Cafe,0.0
+CuisineType_Thai,0.0
+RestaurantName_Urban Chicken Dishes Diner,0.0
+RestaurantName_Urban Burgers Cafe,0.0
+RestaurantName_Top Chicken Dishes Grill,0.0
+RestaurantName_Top Chicken Dishes Eatery,0.0
+RestaurantName_Top Chicken Dishes Diner,0.0
+RestaurantName_Urban Burgers Eatery,0.0
+RestaurantName_Urban Burgers Diner,0.0
+RestaurantName_Urban Pizza Bistro,0.0
+RestaurantName_Urban Burgers Corner,0.0
+RestaurantName_Bombay Kitchen,0.0
+RestaurantName_Bombay House,0.0
+RestaurantName_Curry Cafe,0.0
+RestaurantName_Urban Chicken Dishes Tavern,0.0
+RestaurantName_Curry Bistro,0.0
+RestaurantName_Classic Pizza Grill,0.0
+RestaurantName_Classic Pizza Corner,0.0
+RestaurantName_Classic Pizza Bistro,0.0
+RestaurantName_Classic Chicken Dishes Tavern,0.0
+RestaurantName_Classic Chicken Dishes Kitchen,0.0
+RestaurantName_Classic Chicken Dishes House,0.0
+RestaurantName_Classic Chicken Dishes Grill,0.0
+RestaurantName_Classic Chicken Dishes Eatery,0.0
+RestaurantName_Dragon Tavern,0.0
+RestaurantName_Dragon Kitchen,0.0
+RestaurantName_Dragon House,0.0
+RestaurantName_Dragon Grill,0.0
+RestaurantName_Dragon Eatery,0.0
+RestaurantName_Dragon Diner,0.0
+RestaurantName_Dragon Corner,0.0
+RestaurantName_Dragon Cafe,0.0
+RestaurantName_Dragon Bistro,0.0
+RestaurantName_Urban Chicken Dishes Bistro,0.0
+RestaurantName_Urban Burgers Tavern,0.0
+RestaurantName_Urban Burgers Kitchen,0.0
+RestaurantName_Bombay Grill,0.0
+RestaurantName_Bombay Eatery,0.0
+RestaurantName_Top Chicken Dishes Corner,0.0
+RestaurantName_Curry Diner,0.0
+RestaurantName_Curry Eatery,0.0
+RestaurantName_Curry Grill,0.0
+RestaurantName_Greek Grill,0.0
+RestaurantName_Greek Diner,0.0
+RestaurantName_Greek Corner,0.0
+RestaurantName_Greek Cafe,0.0
+RestaurantName_Curry Corner,0.0
+RestaurantName_Greek Bistro,0.0
+RestaurantName_Golden Kitchen,0.0
+RestaurantName_Golden House,0.0
+RestaurantName_Golden Grill,0.0
+RestaurantName_Golden Eatery,0.0
+RestaurantName_Golden Diner,0.0
+RestaurantName_Golden Corner,0.0
+RestaurantName_Greek House,0.0
+RestaurantName_Golden Cafe,0.0
+RestaurantName_Golden Bistro,0.0
+RestaurantName_King Chicken Dishes Eatery,0.0
+RestaurantName_King Chicken Dishes Grill,0.0
+RestaurantName_King Chicken Dishes Cafe,0.0
+RestaurantName_King Chicken Dishes Bistro,0.0
+RestaurantName_King Burgers Tavern,0.0
+RestaurantName_King Chicken Dishes Corner,0.0
+RestaurantName_King Burgers Kitchen,0.0
+RestaurantName_King Burgers House,0.0
+RestaurantName_King Burgers Eatery,0.0
+RestaurantName_King Burgers Diner,0.0
+RestaurantName_King Burgers Corner,0.0
+RestaurantName_King Burgers Cafe,0.0
+RestaurantName_King Burgers Bistro,0.0
+RestaurantName_Greek Eatery,0.0
+RestaurantName_Greek Tavern,0.0
+RestaurantName_Greek Kitchen,0.0
+RestaurantName_Lotus Corner,0.0
+RestaurantName_Lotus Diner,0.0
+RestaurantName_Lotus Bistro,0.0
+RestaurantName_King Pizza Tavern,0.0
+RestaurantName_King Pizza Kitchen,0.0
+RestaurantName_Lotus Cafe,0.0
+RestaurantName_King Pizza Grill,0.0
+RestaurantName_King Pizza Diner,0.0
+RestaurantName_King Pizza Corner,0.0
+RestaurantName_King Pizza Cafe,0.0
+RestaurantName_King Pizza Bistro,0.0
+RestaurantName_King Chicken Dishes Tavern,0.0
+RestaurantName_King Chicken Dishes Kitchen,0.0
+RestaurantName_King Pizza House,0.0
+RestaurantName_King Chicken Dishes House,0.0
+RestaurantName_Lucky Chicken Dishes Cafe,0.0
+RestaurantName_Lucky Burgers Tavern,0.0
+RestaurantName_Lucky Chicken Dishes Bistro,0.0
+RestaurantName_Lucky Burgers Grill,0.0
+RestaurantName_Lucky Burgers Eatery,0.0
+RestaurantName_Lucky Burgers Diner,0.0
+RestaurantName_Lucky Burgers House,0.0
+RestaurantName_Lucky Burgers Corner,0.0
+RestaurantName_Lucky Burgers Cafe,0.0
+RestaurantName_Curry Tavern,0.0
+RestaurantName_Curry Kitchen,0.0
+RestaurantName_Curry House,0.0
+RestaurantName_Urban Burgers House,0.0
+RestaurantName_Urban Burgers Grill,0.0
+OperatingCostRatio,0.0
+RestaurantName_Lucky Pizza Tavern,0.0
+RestaurantName_Mediterranean Bistro,0.0
+RestaurantName_Lotus Eatery,0.0
+RestaurantName_Lotus Grill,0.0
+RestaurantName_Lotus Tavern,0.0
+RestaurantName_Lucky Burgers Bistro,0.0
+RestaurantName_Lucky Pizza Corner,0.0
+RestaurantName_Lucky Pizza Kitchen,0.0
+RestaurantName_Lucky Chicken Dishes House,0.0
+RestaurantName_Lucky Chicken Dishes Grill,0.0
+RestaurantName_Lucky Chicken Dishes Eatery,0.0
+RestaurantName_Lucky Chicken Dishes Diner,0.0
+RestaurantName_Lucky Chicken Dishes Corner,0.0
+RestaurantName_Lucky Pizza Cafe,0.0
+RestaurantName_Lucky Pizza Grill,0.0
+RestaurantName_Lucky Pizza House,0.0
+RestaurantName_Ottoman House,0.0
+RestaurantName_Ottoman Kitchen,0.0
+RestaurantName_Ottoman Diner,0.0
+RestaurantName_Ottoman Grill,0.0
+RestaurantName_Ottoman Corner,0.0
+RestaurantName_Ottoman Cafe,0.0
+RestaurantName_Ottoman Bistro,0.0
+RestaurantName_Mediterranean House,0.0
+RestaurantName_Mediterranean Grill,0.0
+RestaurantName_Mediterranean Eatery,0.0
+RestaurantName_Mediterranean Diner,0.0
+RestaurantName_Mediterranean Corner,0.0
+RestaurantName_Mediterranean Cafe,0.0
+RestaurantName_Ottoman Tavern,0.0
+RestaurantName_Lucky Pizza Bistro,0.0
+RestaurantName_Lucky Pizza Eatery,0.0
+RestaurantName_Royal Eatery,0.0
+RestaurantName_Royal Diner,0.0
+RestaurantName_Royal Cafe,0.0
+RestaurantName_Royal Corner,0.0
+RestaurantName_Red Tavern,0.0
+RestaurantName_Red Kitchen,0.0
+RestaurantName_Red House,0.0
+RestaurantName_Royal Bistro,0.0
+RestaurantName_Red Eatery,0.0
+RestaurantName_Red Diner,0.0
+RestaurantName_Red Corner,0.0
+RestaurantName_Red Cafe,0.0
+RestaurantName_Souvlaki Eatery,0.0
+RestaurantName_Souvlaki Diner,0.0
+RestaurantName_Souvlaki Corner,0.0
+RestaurantName_Red Grill,0.0
+RestaurantName_Souvlaki Cafe,0.0
+RestaurantName_Souvlaki Bistro,0.0
+RestaurantName_Sakura House,0.0
+RestaurantName_Sakura Tavern,0.0
+RestaurantName_Sakura Eatery,0.0
+RestaurantName_Sakura Corner,0.0
+RestaurantName_Sakura Cafe,0.0
+RestaurantName_Sakura Grill,0.0
+RestaurantName_Sakura Bistro,0.0
+RestaurantName_Royal Tavern,0.0
+RestaurantName_Royal Kitchen,0.0
+RestaurantName_Tandoori Cafe,0.0
+RestaurantName_Tandoori Bistro,0.0
+RestaurantName_Royal House,0.0
+RestaurantName_Royal Grill,0.0
+RestaurantName_Lucky Chicken Dishes Kitchen,0.0
+RestaurantName_Spice House,0.0
+RestaurantName_Spice Kitchen,0.0
+RestaurantName_Spice Tavern,0.0
+RestaurantName_Spice Corner,0.0
+RestaurantName_Spice Bistro,0.0
+RestaurantName_Souvlaki Tavern,0.0
+RestaurantName_Souvlaki Kitchen,0.0
+RestaurantName_Spice Grill,0.0
+RestaurantName_Souvlaki House,0.0
+RestaurantName_Souvlaki Grill,0.0
+RestaurantName_Top Burgers Tavern,0.0
+RestaurantName_Top Chicken Dishes Bistro,0.0
+RestaurantName_Top Burgers Kitchen,0.0
+RestaurantName_Top Burgers House,0.0
+RestaurantName_Top Burgers Eatery,0.0
+RestaurantName_Spice Eatery,0.0
+RestaurantName_Top Burgers Diner,0.0
+RestaurantName_Top Burgers Corner,0.0
+RestaurantName_Top Burgers Bistro,0.0
+RestaurantName_Top Burgers Cafe,0.0
+RestaurantName_Tandoori House,0.0
+RestaurantName_Tandoori Grill,0.0
+RestaurantName_Tandoori Eatery,0.0
+RestaurantName_Tandoori Kitchen,0.0
+RestaurantName_Tandoori Diner,0.0
+RestaurantName_Top Pizza Tavern,0.0
+RestaurantName_Top Pizza House,0.0
+RestaurantName_Top Pizza Kitchen,0.0
+RestaurantName_Top Pizza Grill,0.0
+RestaurantName_Top Pizza Eatery,0.0
+RestaurantName_Top Pizza Corner,0.0
+RestaurantName_Spice Cafe,0.0
+CuisineType_Chinese,0.0
+CuisineType_Chicken Dishes,0.0
+RestaurantName_Classic Chicken Dishes Cafe,0.0
+RestaurantName_Urban Chicken Dishes House,0.0
+RestaurantName_Classic Burgers Tavern,0.0
+RestaurantName_Classic Burgers Kitchen,0.0
+RestaurantName_Classic Burgers House,0.0
+RestaurantName_Classic Chicken Dishes Bistro,0.0
+RestaurantName_Classic Burgers Grill,0.0
+RestaurantName_Classic Burgers Eatery,0.0
+RestaurantName_Classic Burgers Corner,0.0
+RestaurantName_Classic Burgers Diner,0.0
+RestaurantName_Classic Burgers Cafe,0.0
+RestaurantName_Classic Burgers Bistro,0.0
+RestaurantName_Top Pizza Cafe,0.0
+RestaurantName_Top Pizza Bistro,0.0
+RestaurantName_Top Chicken Dishes Kitchen,0.0
+RestaurantName_Top Chicken Dishes House,0.0
+RestaurantName_Urban Chicken Dishes Kitchen,0.0
+RestaurantName_Top Chicken Dishes Cafe,0.0
+Subregion_South Auckland,0.0
+Segment_Ghost Kitchen,0.0
+Segment_Full-service,0.0
+RestaurantName_Urban Pizza Tavern,0.0
+RestaurantName_Urban Pizza Kitchen,0.0
+RestaurantName_Urban Pizza House,0.0
+RestaurantName_Urban Pizza Eatery,0.0
+RestaurantName_Urban Pizza Diner,0.0
+DeliveryCostPerOrder,0.0
+RevenuePerOrder,0.0
+RestaurantName_Classic Chicken Dishes Diner,0.0
+RestaurantName_Classic Chicken Dishes Corner,0.0

@@ -1,0 +1,5 @@
+Scenario,Average Predicted Profit,Profit Improvement
+Baseline,4789.4077,0.0
+OPEX Reduction 5%,5597.953,808.5454
+Delivery Cost Reduction 10%,4789.4077,0.0
+Combined Optimization,5597.953,808.5454
